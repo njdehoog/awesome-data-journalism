@@ -50,3 +50,4 @@ _A curated list of resources for (aspiring) data journalists_
 * [Our World in Data](https://ourworldindata.org/#entries) - More than 3000 charts across 297 topics.
 * [Google Dataset Search](https://datasetsearch.research.google.com) - Google's search engine for publicly available datasets.
 * [World Bank Open Data](https://data.worldbank.org) - Provides access to global development data.
+* [Diplomatica Factbook](https://diplomatica.io) - Open successor to the CIA World Factbook, with cited facts on 261 countries and territories and a free JSON API.
