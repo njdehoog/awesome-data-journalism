@@ -36,6 +36,7 @@ _A curated list of resources for (aspiring) data journalists_
 
 ### Data wrangling
 * [OpenRefine](https://openrefine.org) - An open source tool for cleaning messy data.
+* [Toolardo PDF to Excel](https://toolardo.com/excel/pdf-to-excel) - Extract tables from digital or scanned PDFs to XLSX workbooks in your browser without uploading source documents; verify reconstructed tables against the original.
 
 ### Miscellaneous
 * [Klaxon](https://github.com/themarshallproject/klaxon) - Get an email when a website changes.
